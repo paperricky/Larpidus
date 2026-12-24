@@ -1,13 +1,5 @@
 'use strict';
 
-/* ---------------------------------------------------------------------------
-   Public market price lookup for the desktop shell.
-   Only two fixed HTTPS endpoints are used: CoinGecko for crypto quotes and
-   Yahoo Finance for stocks, ETFs, indices and crypto history. No wallet,
-   account or personal data is sent. If a request fails, the function returns
-   partial data so the page keeps its last saved or local fallback prices.
-   --------------------------------------------------------------------------- */
-
 const https = require('https');
 
 const CRYPTO_IDS = {
