@@ -1,5 +1,3 @@
-# Larpidus, a fake exodus
-
 # Disclaimer
 
 **Larpidus is not affiliated with Exodus in any way.**
