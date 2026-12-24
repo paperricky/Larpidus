@@ -1,4 +1,3 @@
-' Opens Exodus without a console window.
 Option Explicit
 Dim shell, fso, here, launch
 Set shell = CreateObject("WScript.Shell")
