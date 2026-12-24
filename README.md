@@ -16,9 +16,3 @@
 ## CTRL + Q To change your balance.
 
 ![Larpidus](image.png)
-
-![Version](https://img.shields.io/badge/version-1.0-8A63D2)
-![Status](https://img.shields.io/badge/status-released-success)
-![Platform](https://img.shields.io/badge/platform-Windows-blue)
-![Framework](https://img.shields.io/badge/framework-Electron-47848F)
-![Made With](https://img.shields.io/badge/made%20with-JavaScript-yellow)
