@@ -11,8 +11,7 @@ const CRYPTO_IDS = {
   aave: 'aave', shib: 'shiba-inu', pepe: 'pepe', near: 'near', usdt: 'tether'
 };
 
-// Yahoo symbols are used for 90/180-day crypto changes and as a full price
-// backup if CoinGecko is busy or rate-limited.
+
 const CRYPTO_HISTORY_SYMBOLS = {
   btc: 'BTC-USD', eth: 'ETH-USD', sol: 'SOL-USD', xrp: 'XRP-USD',
   ada: 'ADA-USD', link: 'LINK-USD', avax: 'AVAX-USD', doge: 'DOGE-USD',
