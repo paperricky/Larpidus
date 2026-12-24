@@ -4,6 +4,8 @@
 
 **It does not handle real crypto, private keys or recovery phrases. Its purely just to larp**
 
+Also not very good just keep that in mind.
+
 # Built With
 
 ![Electron](https://img.shields.io/badge/Electron-Framework-47848F?logo=electron&logoColor=white)
