@@ -1,0 +1,16 @@
+# Dependencies and build output
+node_modules/
+dist/
+out/
+
+# Local tooling and temporary files
+.freebuff/
+.cloud-attachments/
+.tmp-*/
+.tmp-*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

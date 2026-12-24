@@ -1,0 +1,16 @@
+{
+  "name": "exodus-ui",
+  "productName": "Exodus",
+  "version": "26.12.14",
+  "private": true,
+  "description": "Exodus-style desktop portfolio interface. Unofficial fan-made UI project. Not a real wallet.",
+  "main": "electron-main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-packager . \"Exodus\" --platform=win32 --arch=x64 --out=dist --overwrite --asar --icon=assets/brand/icon.ico --ignore=^/dist --ignore=^\\.freebuff --ignore=^\\.git --ignore=^\\.tmp- --ignore=^\\.cloud-attachments"
+  },
+  "devDependencies": {
+    "electron": "^22.3.27",
+    "electron-packager": "^17.1.2"
+  }
+}
